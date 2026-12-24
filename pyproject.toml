@@ -1,0 +1,20 @@
+[project]
+name = "2-agente-de-codigo"
+version = "0.1.0"
+description = "Asistente de codigo personal programado desde cero con Python. Estilo Claude Code."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "openai>=3.75.0",
+]
+
+[project.scripts]
+agente = "main:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main", "tools"]

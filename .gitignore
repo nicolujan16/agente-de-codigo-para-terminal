@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Build
+2_agente_de_codigo.egg-info/
